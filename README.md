@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rainy AI Frontend 🌧️ 🤖
 
-## Getting Started
+> **Powered by Trae AI (paid!)** 💎
+>
+> _"If you are going to write bugs anyway then debug, why not let AI do the first part?"_
 
-First, run the development server:
+![Coding Cat](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)
+
+![Status: Cool](https://img.shields.io/badge/Status-Cool-blue?style=for-the-badge)
+![Works on my machine](https://img.shields.io/badge/Works_on_my_machine-100%25-green?style=for-the-badge)
+
+Welcome to the frontend of the future! Or at least, *a* future. This project is built with Next.js because we like our React server-side rendered and our hydration errors mysterious.
+
+## 🚀 Getting Started (The Boring Stuff)
+
+You want to run this? bold choice. Here is how you do it:
 
 ```bash
+# Install dependencies (because node_modules are heavy)
+npm install
+
+# Run the dev server (and pray)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser. If you see a login page, it worked! If you see a white screen, check the console and maybe ask AI for help.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack (The Nerd Stuff)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+-   **Next.js 16**: Because we like living on the edge.
+-   **TypeScript**: Because we pretend to like types.
+-   **Ant Design**: Because CSS is hard.
+-   **Tailwind CSS**: Because naming classes is also hard.
 
-## Learn More
+## ✨ Features
 
-To learn more about Next.js, take a look at the following resources:
+-   **Login Page**: It asks for a username and password. Groundbreaking.
+-   **Dashboard**: Shows you your token details. Very secure (trust us).
+-   **Logout**: It actually clears your token now!
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Do whatever you want with it. Just don't blame us if it breaks production.
